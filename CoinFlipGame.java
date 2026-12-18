@@ -9,14 +9,14 @@ public class CoinFlipGame extends JDialog {
     private final Random random = new Random();
 
     public CoinFlipGame(JFrame parent, PlayerState state, Runnable onCashChanged) {
-        super(parent, "Coin Flip (50/50)", true);
+        super(parent, "Coin asghxagdhgxhghasd (50/50)", true);
         this.state = state;
         this.onCashChanged = onCashChanged;
 
         setSize(360, 220);
         setLocationRelativeTo(parent);
         setLayout(new BorderLayout(10, 10));
-        getContentPane().setBackground(new Color(24, 24, 30));
+        getContentPane().setBackground(new Color(65, 24, 30));
 
         // Bet input
         JPanel top = new JPanel(new FlowLayout(FlowLayout.CENTER, 8, 10));

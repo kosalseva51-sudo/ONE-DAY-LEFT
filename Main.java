@@ -32,7 +32,7 @@ public class Main extends JFrame {
         );
 
         // Number Guessing Game
-        JButton numberGuessBtn = new JButton("Number Guessing");
+        JButton numberGuessBtn = new JButton("Gesst the number");
         numberGuessBtn.addActionListener(e ->
             new NumberGuessGame(this, state, this::updateCashLabel).setVisible(true)
         );
